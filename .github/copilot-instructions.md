@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-Este repositório template fornece instruções e agentes especializados para o GitHub Copilot. O projeto segue padrões rigorosos de desenvolvimento em TypeScript, com foco em qualidade, tipagem completa e manutenibilidade.
+O projeto segue padrões rigorosos de desenvolvimento em TypeScript, com foco em qualidade, tipagem completa e manutenibilidade.
 
 ## Stack Tecnológico
 
