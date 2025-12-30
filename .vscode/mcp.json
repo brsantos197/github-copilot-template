@@ -30,7 +30,7 @@
         "mcp-remote",
         "https://mcp.v0.dev",
         "--header",
-        "Authorization: Bearer v1:ybGUhV5saJhIU1BlhBcNYoxx:jIPIe5YX1ZyJQ8fg8ExUIem8"
+        "Authorization: Bearer ${V0_API_KEY}"
       ]
     },
 		"figma": {
